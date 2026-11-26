@@ -1,0 +1,19 @@
+output "bucket_id" {
+  description = "The name/ID of the S3 bucket"
+  value       = aws_s3_bucket.this.id
+}
+
+output "bucket_arn" {
+  description = "The Amazon Resource Name (ARN) of the bucket"
+  value       = aws_s3_bucket.this.arn
+}
+
+output "bucket_domain_name" {
+  description = "The domain name of the bucket"
+  value       = aws_s3_bucket.this.bucket_domain_name
+}
+
+output "iam_policy_arn" {
+  description = "The ARN of the IAM policy granting state management access"
+  value       = aws_iam_policy.terraform_state_access.arn
+}
